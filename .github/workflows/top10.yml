@@ -35,11 +35,19 @@ jobs:
             echo "Niets veranderd."
             exit 0
           fi
+          git diff --cached --name-only -- top10 > /tmp/changed.txt
           git config user.name "nuvio-top10-bot"
           git config user.email "nuvio-top10-bot@users.noreply.github.com"
           git commit -m "Top 10 NL bijgewerkt"
+          ok=0
           for i in 1 2 3; do
-            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            if git pull --rebase origin main && git push origin HEAD:main; then ok=1; break; fi
             sleep 5
           done
-          exit 1
+          [ "$ok" = 1 ] || exit 1
+          # AIOMetadata leest de lijsten via jsDelivr (dat geeft application/json; raw.githubusercontent geeft text/plain).
+          # jsDelivr bewaart een branch-bestand tot 12 uur: na elke wijziging de gewijzigde bestanden verversen.
+          sleep 10
+          while read -r f; do
+            curl -fsS -m 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$f" > /dev/null && echo "ververst: $f" || echo "verversen mislukt: $f"
+          done < /tmp/changed.txt
