@@ -1,0 +1,54 @@
+{
+ "metas": [
+  {
+   "id": "tmdb:259909",
+   "type": "series",
+   "name": "Dexter: Resurrection"
+  },
+  {
+   "id": "tmdb:153312",
+   "type": "series",
+   "name": "Tulsa King"
+  },
+  {
+   "id": "tmdb:218347",
+   "type": "series",
+   "name": "Sweetpea"
+  },
+  {
+   "id": "tmdb:290856",
+   "type": "series",
+   "name": "Marshals"
+  },
+  {
+   "id": "tmdb:117488",
+   "type": "series",
+   "name": "Yellowjackets"
+  },
+  {
+   "id": "tmdb:1908",
+   "type": "series",
+   "name": "Miami Vice"
+  },
+  {
+   "id": "tmdb:247718",
+   "type": "series",
+   "name": "MobLand"
+  },
+  {
+   "id": "tmdb:91820",
+   "type": "series",
+   "name": "Couples Therapy"
+  },
+  {
+   "id": "tmdb:333609",
+   "type": "series",
+   "name": "Crime Scene Raw"
+  },
+  {
+   "id": "tmdb:217211",
+   "type": "series",
+   "name": "The Irrational"
+  }
+ ]
+}

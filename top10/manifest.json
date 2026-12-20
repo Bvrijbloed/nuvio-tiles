@@ -1,0 +1,134 @@
+{
+ "id": "nl.nuvio.top10",
+ "version": "1.0.0",
+ "name": "Nuvio Top 10 NL (verbeterd)",
+ "description": "Nederlandse Top 10 per dienst uit fp-crawler, met correcties voor naamgenoten. Gemaakt door Nuvio Familie Studio.",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie",
+  "series",
+  "all"
+ ],
+ "idPrefixes": [
+  "tmdb:"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "nl_netflix_movies",
+   "name": "Top 10 Netflix · films (NL, verbeterd)"
+  },
+  {
+   "type": "series",
+   "id": "nl_netflix_series",
+   "name": "Top 10 Netflix · series (NL, verbeterd)"
+  },
+  {
+   "type": "movie",
+   "id": "nl_netflix_kids-movies",
+   "name": "Top 10 Netflix · kids films (NL, verbeterd)"
+  },
+  {
+   "type": "series",
+   "id": "nl_netflix_kids-tv-shows",
+   "name": "Top 10 Netflix · kids series (NL, verbeterd)"
+  },
+  {
+   "type": "movie",
+   "id": "nl_hbo-max_movies",
+   "name": "Top 10 HBO Max · films (NL, verbeterd)"
+  },
+  {
+   "type": "series",
+   "id": "nl_hbo-max_series",
+   "name": "Top 10 HBO Max · series (NL, verbeterd)"
+  },
+  {
+   "type": "movie",
+   "id": "nl_disney_movies",
+   "name": "Top 10 Disney+ · films (NL, verbeterd)"
+  },
+  {
+   "type": "series",
+   "id": "nl_disney_series",
+   "name": "Top 10 Disney+ · series (NL, verbeterd)"
+  },
+  {
+   "type": "movie",
+   "id": "nl_amazon-prime_movies",
+   "name": "Top 10 Prime Video · films (NL, verbeterd)"
+  },
+  {
+   "type": "series",
+   "id": "nl_amazon-prime_series",
+   "name": "Top 10 Prime Video · series (NL, verbeterd)"
+  },
+  {
+   "type": "movie",
+   "id": "nl_apple-tv_movies",
+   "name": "Top 10 Apple TV+ · films (NL, verbeterd)"
+  },
+  {
+   "type": "series",
+   "id": "nl_apple-tv_series",
+   "name": "Top 10 Apple TV+ · series (NL, verbeterd)"
+  },
+  {
+   "type": "movie",
+   "id": "nl_amazon_movies",
+   "name": "Top 10 Amazon (huur) · films (NL, verbeterd)"
+  },
+  {
+   "type": "movie",
+   "id": "nl_apple-tv-store_movies",
+   "name": "Top 10 Apple TV (huur) · films (NL, verbeterd)"
+  },
+  {
+   "type": "movie",
+   "id": "nl_google_movies",
+   "name": "Top 10 Google Play · films (NL, verbeterd)"
+  },
+  {
+   "type": "movie",
+   "id": "nl_rakuten-tv_movies",
+   "name": "Top 10 Rakuten TV · films (NL, verbeterd)"
+  },
+  {
+   "type": "movie",
+   "id": "nl_viaplay_movies",
+   "name": "Top 10 Viaplay · films (NL, verbeterd)"
+  },
+  {
+   "type": "series",
+   "id": "nl_viaplay_series",
+   "name": "Top 10 Viaplay · series (NL, verbeterd)"
+  },
+  {
+   "type": "all",
+   "id": "nl_videoland_overall",
+   "name": "Top 10 Videoland (NL, verbeterd)"
+  },
+  {
+   "type": "movie",
+   "id": "nl_videoland_overall_movies",
+   "name": "Top 10 Videoland · films (NL, verbeterd)"
+  },
+  {
+   "type": "series",
+   "id": "nl_videoland_overall_series",
+   "name": "Top 10 Videoland · series (NL, verbeterd)"
+  },
+  {
+   "type": "movie",
+   "id": "nl_skyshowtime_movies",
+   "name": "Top 10 SkyShowtime · films (NL, verbeterd)"
+  },
+  {
+   "type": "series",
+   "id": "nl_skyshowtime_series",
+   "name": "Top 10 SkyShowtime · series (NL, verbeterd)"
+  }
+ ]
+}

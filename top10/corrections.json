@@ -1,0 +1,8 @@
+{
+ "version": 1,
+ "uitleg": "Correcties voor de Nederlandse Top 10. Een regel geldt alleen als de crawler deze titel aan precies het nummer in 'from' koppelt; 'to' is de juiste TMDB-titel. 'charts' (optioneel) beperkt tot bepaalde lijsten. De Studio vult dit bestand dagelijks aan; met de hand toevoegen mag ook.",
+ "corrections": [
+  {"title": "Beauty and the Geek", "from": "tv:743", "to": "tv:294060", "source": "studio", "added": "2026-12-20", "note": "VS-versie 2005 i.p.v. Nederlandse versie (Prime Video, 2025)"},
+  {"title": "The Voice Kids", "from": "tv:50481", "to": "tv:119935", "source": "studio", "added": "2026-12-20", "note": "Duitse versie i.p.v. Nederlandse (Videoland)"}
+ ]
+}

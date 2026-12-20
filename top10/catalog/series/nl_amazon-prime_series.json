@@ -1,0 +1,54 @@
+{
+ "metas": [
+  {
+   "id": "tmdb:294060",
+   "type": "series",
+   "name": "Beauty and the Geek"
+  },
+  {
+   "id": "tmdb:250670",
+   "type": "series",
+   "name": "Maxton Hall - The World Between Us"
+  },
+  {
+   "id": "tmdb:340420",
+   "type": "series",
+   "name": "Niels & Martijn Leren Vrouwen Begrijpen"
+  },
+  {
+   "id": "tmdb:84773",
+   "type": "series",
+   "name": "The Lord of the Rings: The Rings of Power"
+  },
+  {
+   "id": "tmdb:249522",
+   "type": "series",
+   "name": "Beast Games"
+  },
+  {
+   "id": "tmdb:171802",
+   "type": "series",
+   "name": "Blade Runner 2099"
+  },
+  {
+   "id": "tmdb:273240",
+   "type": "series",
+   "name": "Off Campus"
+  },
+  {
+   "id": "tmdb:303044",
+   "type": "series",
+   "name": "Campus Drivers"
+  },
+  {
+   "id": "tmdb:108978",
+   "type": "series",
+   "name": "Reacher"
+  },
+  {
+   "id": "tmdb:273207",
+   "type": "series",
+   "name": "Neagley"
+  }
+ ]
+}

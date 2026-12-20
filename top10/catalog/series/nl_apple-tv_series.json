@@ -1,0 +1,54 @@
+{
+ "metas": [
+  {
+   "id": "tmdb:292741",
+   "type": "series",
+   "name": "Nocturne"
+  },
+  {
+   "id": "tmdb:343253",
+   "type": "series",
+   "name": "Timberlake"
+  },
+  {
+   "id": "tmdb:254630",
+   "type": "series",
+   "name": "12 12 12"
+  },
+  {
+   "id": "tmdb:95480",
+   "type": "series",
+   "name": "Slow Horses"
+  },
+  {
+   "id": "tmdb:130853",
+   "type": "series",
+   "name": "Bad Monkey"
+  },
+  {
+   "id": "tmdb:248830",
+   "type": "series",
+   "name": "Stick"
+  },
+  {
+   "id": "tmdb:97546",
+   "type": "series",
+   "name": "Ted Lasso"
+  },
+  {
+   "id": "tmdb:125988",
+   "type": "series",
+   "name": "Silo"
+  },
+  {
+   "id": "tmdb:196322",
+   "type": "series",
+   "name": "Dark Matter"
+  },
+  {
+   "id": "tmdb:95396",
+   "type": "series",
+   "name": "Severance"
+  }
+ ]
+}

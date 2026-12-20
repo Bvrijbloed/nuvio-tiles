@@ -1,0 +1,19 @@
+{
+ "crawlerDate": "December 20, 2026",
+ "crawlerScrapedAt": "2026-12-20T19:37:08.707889+00:00",
+ "applied": [
+  {
+   "chart": "amazon-prime.series",
+   "rank": 1,
+   "title": "Beauty and the Geek",
+   "correction": "tv:743->tv:294060"
+  },
+  {
+   "chart": "videoland.overall",
+   "rank": 6,
+   "title": "The Voice Kids",
+   "correction": "tv:50481->tv:119935"
+  }
+ ],
+ "generatedAt": "2026-12-20T21:51:03+00:00"
+}
