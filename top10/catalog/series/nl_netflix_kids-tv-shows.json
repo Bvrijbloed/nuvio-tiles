@@ -21,19 +21,24 @@
    "name": "Doozie's Doghouse"
   },
   {
-   "id": "tmdb:231725",
-   "type": "series",
-   "name": "Mermaid Magic"
-  },
-  {
    "id": "tmdb:279601",
    "type": "series",
    "name": "Man Vs Baby"
   },
   {
+   "id": "tmdb:231725",
+   "type": "series",
+   "name": "Mermaid Magic"
+  },
+  {
    "id": "tmdb:331822",
    "type": "series",
    "name": "Sunshine Girls"
+  },
+  {
+   "id": "tmdb:69501",
+   "type": "series",
+   "name": "Bing"
   }
  ]
 }

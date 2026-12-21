@@ -21,19 +21,14 @@
    "name": "Goede Tijden, Slechte Tijden"
   },
   {
-   "id": "tmdb:119935",
-   "type": "series",
-   "name": "The Voice Kids"
-  },
-  {
    "id": "tmdb:124428",
    "type": "series",
    "name": "B&B Vol Liefde"
   },
   {
-   "id": "tmdb:226587",
+   "id": "tmdb:119935",
    "type": "series",
-   "name": "De Moeite Waard ?!"
+   "name": "The Voice Kids"
   },
   {
    "id": "tmdb:339596",
@@ -41,9 +36,19 @@
    "name": "Missie Verhulst"
   },
   {
+   "id": "tmdb:226587",
+   "type": "series",
+   "name": "De Moeite Waard ?!"
+  },
+  {
    "id": "tmdb:124272",
    "type": "series",
    "name": "Zeeman Confronteert: Stalkers"
+  },
+  {
+   "id": "tmdb:115128",
+   "type": "series",
+   "name": "Het Perfecte Plaatje"
   }
  ]
 }
