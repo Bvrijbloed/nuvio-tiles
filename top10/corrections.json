@@ -1,6 +1,6 @@
 {
  "version": 1,
- "uitleg": "Correcties voor de Nederlandse Top 10. Een regel geldt alleen als de crawler deze titel aan precies het nummer in 'from' koppelt; 'to' is de juiste TMDB-titel. 'charts' (optioneel) beperkt tot bepaalde lijsten. De Studio vult dit bestand dagelijks aan; met de hand toevoegen mag ook.",
+ "uitleg": "Correcties voor de Nederlandse Top 10. Een regel geldt alleen als de crawler deze titel aan precies het nummer in 'from' koppelt; 'to' is de juiste TMDB-titel. 'charts' (optioneel) beperkt tot bepaalde lijsten. De Studio vult dit bestand dagelijks aan; met de hand toevoegen mag ook. Een regel met from gelijk aan to houdt een titel zoals hij is (blokkeert een automatische correctie).",
  "corrections": [
   {
    "title": "Beauty and the Geek",
@@ -21,10 +21,10 @@
   {
    "title": "Mutiny",
    "from": "movie:1288445",
-   "to": "movie:227296",
-   "source": "studio",
+   "to": "movie:1288445",
+   "source": "hand",
    "added": "2026-12-21",
-   "note": "Prime Video · films plek 3: Mutiny, 2026, en → Mutiny, 1952, en (staat op de dienst)"
+   "note": "GEEN fout: de crawler had gelijk (Jason Statham, 2026). Studio verving hem op 21-12 ten onrechte door Mutiny (1952); deze regel houdt hem zoals hij is."
   }
  ]
 }
