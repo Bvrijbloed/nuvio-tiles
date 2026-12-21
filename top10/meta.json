@@ -3,10 +3,22 @@
  "crawlerScrapedAt": "2026-12-20T19:37:08.707889+00:00",
  "applied": [
   {
+   "chart": "amazon-prime.movies",
+   "rank": 3,
+   "title": "Mutiny",
+   "correction": "movie:1288445->movie:227296"
+  },
+  {
    "chart": "amazon-prime.series",
    "rank": 1,
    "title": "Beauty and the Geek",
    "correction": "tv:743->tv:294060"
+  },
+  {
+   "chart": "rakuten-tv.movies",
+   "rank": 5,
+   "title": "Mutiny",
+   "correction": "movie:1288445->movie:227296"
   },
   {
    "chart": "videoland.overall",
@@ -15,5 +27,5 @@
    "correction": "tv:50481->tv:119935"
   }
  ],
- "generatedAt": "2026-12-20T21:51:03+00:00"
+ "generatedAt": "2026-12-21T08:40:25+00:00"
 }
