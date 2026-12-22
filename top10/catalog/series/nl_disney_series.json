@@ -16,24 +16,19 @@
    "name": "Tracker"
   },
   {
-   "id": "tmdb:154521",
-   "type": "series",
-   "name": "The Kardashians"
-  },
-  {
    "id": "tmdb:84958",
    "type": "series",
    "name": "Loki"
   },
   {
+   "id": "tmdb:154521",
+   "type": "series",
+   "name": "The Kardashians"
+  },
+  {
    "id": "tmdb:213375",
    "type": "series",
    "name": "VisionQuest"
-  },
-  {
-   "id": "tmdb:456",
-   "type": "series",
-   "name": "The Simpsons"
   },
   {
    "id": "tmdb:328337",
@@ -49,6 +44,11 @@
    "id": "tmdb:75219",
    "type": "series",
    "name": "9-1-1"
+  },
+  {
+   "id": "tmdb:456",
+   "type": "series",
+   "name": "The Simpsons"
   }
  ]
 }

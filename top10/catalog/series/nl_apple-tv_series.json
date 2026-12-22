@@ -6,6 +6,11 @@
    "name": "Nocturne"
   },
   {
+   "id": "tmdb:95480",
+   "type": "series",
+   "name": "Slow Horses"
+  },
+  {
    "id": "tmdb:343253",
    "type": "series",
    "name": "Timberlake"
@@ -14,11 +19,6 @@
    "id": "tmdb:254630",
    "type": "series",
    "name": "12 12 12"
-  },
-  {
-   "id": "tmdb:95480",
-   "type": "series",
-   "name": "Slow Horses"
   },
   {
    "id": "tmdb:97546",
@@ -31,24 +31,24 @@
    "name": "Bad Monkey"
   },
   {
-   "id": "tmdb:248830",
-   "type": "series",
-   "name": "Stick"
-  },
-  {
    "id": "tmdb:125988",
    "type": "series",
    "name": "Silo"
   },
   {
-   "id": "tmdb:196322",
+   "id": "tmdb:248830",
    "type": "series",
-   "name": "Dark Matter"
+   "name": "Stick"
   },
   {
-   "id": "tmdb:95396",
+   "id": "tmdb:270476",
    "type": "series",
-   "name": "Severance"
+   "name": "Widow's Bay"
+  },
+  {
+   "id": "tmdb:312693",
+   "type": "series",
+   "name": "Small Prophets"
   }
  ]
 }

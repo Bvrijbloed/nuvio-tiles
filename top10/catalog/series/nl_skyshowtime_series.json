@@ -1,6 +1,11 @@
 {
  "metas": [
   {
+   "id": "tmdb:296244",
+   "type": "series",
+   "name": "Frisco King"
+  },
+  {
    "id": "tmdb:153312",
    "type": "series",
    "name": "Tulsa King"
@@ -11,6 +16,11 @@
    "name": "Dexter: Resurrection"
   },
   {
+   "id": "tmdb:117488",
+   "type": "series",
+   "name": "Yellowjackets"
+  },
+  {
    "id": "tmdb:218347",
    "type": "series",
    "name": "Sweetpea"
@@ -19,11 +29,6 @@
    "id": "tmdb:290856",
    "type": "series",
    "name": "Marshals"
-  },
-  {
-   "id": "tmdb:117488",
-   "type": "series",
-   "name": "Yellowjackets"
   },
   {
    "id": "tmdb:1908",
@@ -44,11 +49,6 @@
    "id": "tmdb:91820",
    "type": "series",
    "name": "Couples Therapy"
-  },
-  {
-   "id": "tmdb:217211",
-   "type": "series",
-   "name": "The Irrational"
   }
  ]
 }

@@ -21,19 +21,19 @@
    "name": "Dune"
   },
   {
-   "id": "tmdb:1153576",
-   "type": "movie",
-   "name": "Street Fighter"
-  },
-  {
    "id": "tmdb:772",
    "type": "movie",
    "name": "Home Alone 2: Lost in New York"
   },
   {
-   "id": "tmdb:1165366",
+   "id": "tmdb:1153576",
    "type": "movie",
-   "name": "De Gaulle: Résistance"
+   "name": "Street Fighter"
+  },
+  {
+   "id": "tmdb:1263337",
+   "type": "movie",
+   "name": "Heart of the Beast"
   },
   {
    "id": "tmdb:969681",

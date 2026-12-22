@@ -1,14 +1,19 @@
 {
  "metas": [
   {
-   "id": "tmdb:72748",
-   "type": "series",
-   "name": "Strike"
-  },
-  {
    "id": "tmdb:81723",
    "type": "series",
    "name": "The Gilded Age"
+  },
+  {
+   "id": "tmdb:34634",
+   "type": "series",
+   "name": "Gold Rush"
+  },
+  {
+   "id": "tmdb:72748",
+   "type": "series",
+   "name": "Strike"
   },
   {
    "id": "tmdb:90046",
@@ -36,19 +41,14 @@
    "name": "Dune: Prophecy"
   },
   {
-   "id": "tmdb:254514",
+   "id": "tmdb:34045",
    "type": "series",
-   "name": "Harry Potter: Wizards of Baking"
+   "name": "Sister Wives"
   },
   {
    "id": "tmdb:274679",
    "type": "series",
    "name": "Jeroen's Abandoned Adventures"
-  },
-  {
-   "id": "tmdb:34045",
-   "type": "series",
-   "name": "Sister Wives"
   }
  ]
 }
