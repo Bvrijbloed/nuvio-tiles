@@ -1,6 +1,6 @@
 {
- "crawlerDate": "December 22, 2026",
- "crawlerScrapedAt": "2026-12-22T21:06:50.190037+00:00",
+ "crawlerDate": "December 23, 2026",
+ "crawlerScrapedAt": "2026-12-23T20:59:41.851842+00:00",
  "applied": [
   {
    "chart": "amazon-prime.movies",
@@ -15,17 +15,11 @@
    "correction": "tv:743->tv:294060"
   },
   {
-   "chart": "rakuten-tv.movies",
-   "rank": 5,
-   "title": "Mutiny",
-   "correction": "movie:1288445->movie:1288445"
-  },
-  {
    "chart": "videoland.overall",
    "rank": 6,
    "title": "The Voice Kids",
    "correction": "tv:50481->tv:119935"
   }
  ],
- "generatedAt": "2026-12-22T21:28:05+00:00"
+ "generatedAt": "2026-12-23T21:19:49+00:00"
 }

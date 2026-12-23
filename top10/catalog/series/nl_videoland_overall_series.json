@@ -11,9 +11,9 @@
    "name": "Waar de F*ck is Stuk"
   },
   {
-   "id": "tmdb:8308",
+   "id": "tmdb:124428",
    "type": "series",
-   "name": "Expeditie Robinson"
+   "name": "B&B Vol Liefde"
   },
   {
    "id": "tmdb:11890",
@@ -21,9 +21,9 @@
    "name": "Goede Tijden, Slechte Tijden"
   },
   {
-   "id": "tmdb:124428",
+   "id": "tmdb:8308",
    "type": "series",
-   "name": "B&B Vol Liefde"
+   "name": "Expeditie Robinson"
   },
   {
    "id": "tmdb:119935",
@@ -36,9 +36,9 @@
    "name": "Missie Verhulst"
   },
   {
-   "id": "tmdb:226587",
+   "id": "tmdb:115128",
    "type": "series",
-   "name": "De Moeite Waard ?!"
+   "name": "Het Perfecte Plaatje"
   },
   {
    "id": "tmdb:124272",
@@ -46,9 +46,9 @@
    "name": "Zeeman Confronteert: Stalkers"
   },
   {
-   "id": "tmdb:115128",
+   "id": "tmdb:226587",
    "type": "series",
-   "name": "Het Perfecte Plaatje"
+   "name": "De Moeite Waard ?!"
   }
  ]
 }

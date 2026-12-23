@@ -6,14 +6,24 @@
    "name": "The Gilded Age"
   },
   {
-   "id": "tmdb:34634",
+   "id": "tmdb:2190",
    "type": "series",
-   "name": "Gold Rush"
+   "name": "South Park"
   },
   {
    "id": "tmdb:72748",
    "type": "series",
    "name": "Strike"
+  },
+  {
+   "id": "tmdb:34634",
+   "type": "series",
+   "name": "Gold Rush"
+  },
+  {
+   "id": "tmdb:290564",
+   "type": "series",
+   "name": "90 Day: Hunt For Love"
   },
   {
    "id": "tmdb:90046",
@@ -39,16 +49,6 @@
    "id": "tmdb:90228",
    "type": "series",
    "name": "Dune: Prophecy"
-  },
-  {
-   "id": "tmdb:34045",
-   "type": "series",
-   "name": "Sister Wives"
-  },
-  {
-   "id": "tmdb:274679",
-   "type": "series",
-   "name": "Jeroen's Abandoned Adventures"
   }
  ]
 }

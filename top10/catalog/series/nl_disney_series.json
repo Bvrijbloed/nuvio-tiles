@@ -11,19 +11,24 @@
    "name": "Percy Jackson and the Olympians"
   },
   {
-   "id": "tmdb:211288",
-   "type": "series",
-   "name": "Tracker"
-  },
-  {
    "id": "tmdb:84958",
    "type": "series",
    "name": "Loki"
   },
   {
+   "id": "tmdb:211288",
+   "type": "series",
+   "name": "Tracker"
+  },
+  {
    "id": "tmdb:154521",
    "type": "series",
    "name": "The Kardashians"
+  },
+  {
+   "id": "tmdb:346404",
+   "type": "series",
+   "name": "Marvel Recap"
   },
   {
    "id": "tmdb:213375",
@@ -36,19 +41,14 @@
    "name": "Bluey Compilations"
   },
   {
-   "id": "tmdb:312359",
-   "type": "series",
-   "name": "Dragon Ball Super: Beerus"
-  },
-  {
    "id": "tmdb:75219",
    "type": "series",
    "name": "9-1-1"
   },
   {
-   "id": "tmdb:456",
+   "id": "tmdb:312359",
    "type": "series",
-   "name": "The Simpsons"
+   "name": "Dragon Ball Super: Beerus"
   }
  ]
 }

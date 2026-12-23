@@ -11,14 +11,14 @@
    "name": "Juliet"
   },
   {
-   "id": "tmdb:292664",
-   "type": "series",
-   "name": "The Kollective"
-  },
-  {
    "id": "tmdb:220403",
    "type": "series",
    "name": "F1 Historie"
+  },
+  {
+   "id": "tmdb:292664",
+   "type": "series",
+   "name": "The Kollective"
   },
   {
    "id": "tmdb:221917",
