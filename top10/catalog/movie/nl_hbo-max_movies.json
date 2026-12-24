@@ -11,6 +11,11 @@
    "name": "Dune"
   },
   {
+   "id": "tmdb:671",
+   "type": "movie",
+   "name": "Harry Potter and the Philosopher's Stone"
+  },
+  {
    "id": "tmdb:1302904",
    "type": "movie",
    "name": "Practical Magic 2"
@@ -34,11 +39,6 @@
    "id": "tmdb:338970",
    "type": "movie",
    "name": "Tomb Raider"
-  },
-  {
-   "id": "tmdb:6435",
-   "type": "movie",
-   "name": "Practical Magic"
   },
   {
    "id": "tmdb:508",

@@ -11,14 +11,14 @@
    "name": "Tulsa King"
   },
   {
-   "id": "tmdb:218347",
-   "type": "series",
-   "name": "Sweetpea"
-  },
-  {
    "id": "tmdb:259909",
    "type": "series",
    "name": "Dexter: Resurrection"
+  },
+  {
+   "id": "tmdb:218347",
+   "type": "series",
+   "name": "Sweetpea"
   },
   {
    "id": "tmdb:117488",
@@ -36,14 +36,14 @@
    "name": "Miami Vice"
   },
   {
-   "id": "tmdb:247718",
-   "type": "series",
-   "name": "MobLand"
-  },
-  {
    "id": "tmdb:91820",
    "type": "series",
    "name": "Couples Therapy"
+  },
+  {
+   "id": "tmdb:247718",
+   "type": "series",
+   "name": "MobLand"
   },
   {
    "id": "tmdb:333609",

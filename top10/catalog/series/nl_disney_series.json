@@ -6,6 +6,21 @@
    "name": "Only Murders in the Building"
   },
   {
+   "id": "tmdb:211288",
+   "type": "series",
+   "name": "Tracker"
+  },
+  {
+   "id": "tmdb:125935",
+   "type": "series",
+   "name": "Abbott Elementary"
+  },
+  {
+   "id": "tmdb:346404",
+   "type": "series",
+   "name": "Marvel Recap"
+  },
+  {
    "id": "tmdb:103540",
    "type": "series",
    "name": "Percy Jackson and the Olympians"
@@ -16,19 +31,9 @@
    "name": "Loki"
   },
   {
-   "id": "tmdb:211288",
-   "type": "series",
-   "name": "Tracker"
-  },
-  {
    "id": "tmdb:154521",
    "type": "series",
    "name": "The Kardashians"
-  },
-  {
-   "id": "tmdb:346404",
-   "type": "series",
-   "name": "Marvel Recap"
   },
   {
    "id": "tmdb:213375",
@@ -44,11 +49,6 @@
    "id": "tmdb:75219",
    "type": "series",
    "name": "9-1-1"
-  },
-  {
-   "id": "tmdb:312359",
-   "type": "series",
-   "name": "Dragon Ball Super: Beerus"
   }
  ]
 }

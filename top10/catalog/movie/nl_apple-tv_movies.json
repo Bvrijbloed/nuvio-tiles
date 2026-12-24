@@ -6,14 +6,19 @@
    "name": "Spirited"
   },
   {
+   "id": "tmdb:1137844",
+   "type": "movie",
+   "name": "Mayday"
+  },
+  {
    "id": "tmdb:1280115",
    "type": "movie",
    "name": "Way of the Warrior Kid"
   },
   {
-   "id": "tmdb:1137844",
+   "id": "tmdb:13187",
    "type": "movie",
-   "name": "Mayday"
+   "name": "A Charlie Brown Christmas"
   },
   {
    "id": "tmdb:911430",
@@ -39,11 +44,6 @@
    "id": "tmdb:1780407",
    "type": "movie",
    "name": "Snoopy Presents: 12 Days of Snoopy"
-  },
-  {
-   "id": "tmdb:13187",
-   "type": "movie",
-   "name": "A Charlie Brown Christmas"
   },
   {
    "id": "tmdb:877817",

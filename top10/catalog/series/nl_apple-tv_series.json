@@ -6,9 +6,14 @@
    "name": "Nocturne"
   },
   {
-   "id": "tmdb:95480",
+   "id": "tmdb:254630",
    "type": "series",
-   "name": "Slow Horses"
+   "name": "12 12 12"
+  },
+  {
+   "id": "tmdb:248830",
+   "type": "series",
+   "name": "Stick"
   },
   {
    "id": "tmdb:343253",
@@ -16,9 +21,14 @@
    "name": "Timberlake"
   },
   {
-   "id": "tmdb:254630",
+   "id": "tmdb:130853",
    "type": "series",
-   "name": "12 12 12"
+   "name": "Bad Monkey"
+  },
+  {
+   "id": "tmdb:95480",
+   "type": "series",
+   "name": "Slow Horses"
   },
   {
    "id": "tmdb:97546",
@@ -26,19 +36,9 @@
    "name": "Ted Lasso"
   },
   {
-   "id": "tmdb:130853",
-   "type": "series",
-   "name": "Bad Monkey"
-  },
-  {
    "id": "tmdb:125988",
    "type": "series",
    "name": "Silo"
-  },
-  {
-   "id": "tmdb:248830",
-   "type": "series",
-   "name": "Stick"
   },
   {
    "id": "tmdb:270476",

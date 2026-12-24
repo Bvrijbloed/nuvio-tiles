@@ -1,9 +1,9 @@
 {
  "metas": [
   {
-   "id": "tmdb:294060",
+   "id": "tmdb:250670",
    "type": "series",
-   "name": "Beauty and the Geek"
+   "name": "Maxton Hall - The World Between Us"
   },
   {
    "id": "tmdb:340420",
@@ -11,14 +11,14 @@
    "name": "Niels & Martijn Leren Vrouwen Begrijpen"
   },
   {
+   "id": "tmdb:294060",
+   "type": "series",
+   "name": "Beauty and the Geek"
+  },
+  {
    "id": "tmdb:84773",
    "type": "series",
    "name": "The Lord of the Rings: The Rings of Power"
-  },
-  {
-   "id": "tmdb:250670",
-   "type": "series",
-   "name": "Maxton Hall - The World Between Us"
   },
   {
    "id": "tmdb:249522",
