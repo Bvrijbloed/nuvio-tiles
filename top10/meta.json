@@ -1,16 +1,16 @@
 {
- "crawlerDate": "December 24, 2026",
- "crawlerScrapedAt": "2026-12-24T20:56:38.623313+00:00",
+ "crawlerDate": "December 25, 2026",
+ "crawlerScrapedAt": "2026-12-25T20:54:14.162368+00:00",
  "applied": [
   {
    "chart": "amazon-prime.movies",
-   "rank": 1,
+   "rank": 2,
    "title": "Mutiny",
    "correction": "movie:1288445->movie:1288445"
   },
   {
    "chart": "amazon-prime.series",
-   "rank": 3,
+   "rank": 1,
    "title": "Beauty and the Geek",
    "correction": "tv:743->tv:294060"
   },
@@ -21,5 +21,5 @@
    "correction": "tv:50481->tv:119935"
   }
  ],
- "generatedAt": "2026-12-24T21:18:44+00:00"
+ "generatedAt": "2026-12-25T21:19:52+00:00"
 }

@@ -1,14 +1,14 @@
 {
  "metas": [
   {
-   "id": "tmdb:296244",
-   "type": "series",
-   "name": "Frisco King"
-  },
-  {
    "id": "tmdb:153312",
    "type": "series",
    "name": "Tulsa King"
+  },
+  {
+   "id": "tmdb:296244",
+   "type": "series",
+   "name": "Frisco King"
   },
   {
    "id": "tmdb:259909",
@@ -26,14 +26,14 @@
    "name": "Yellowjackets"
   },
   {
-   "id": "tmdb:290856",
-   "type": "series",
-   "name": "Marshals"
-  },
-  {
    "id": "tmdb:1908",
    "type": "series",
    "name": "Miami Vice"
+  },
+  {
+   "id": "tmdb:290856",
+   "type": "series",
+   "name": "Marshals"
   },
   {
    "id": "tmdb:91820",

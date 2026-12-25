@@ -6,6 +6,11 @@
    "name": "Salish's 12 Games of Christmas"
   },
   {
+   "id": "tmdb:279601",
+   "type": "series",
+   "name": "Man Vs Baby"
+  },
+  {
    "id": "tmdb:336605",
    "type": "series",
    "name": "Gabby's Dollhouse: Makers and Bakers Holiday"
@@ -24,11 +29,6 @@
    "id": "tmdb:231725",
    "type": "series",
    "name": "Mermaid Magic"
-  },
-  {
-   "id": "tmdb:279601",
-   "type": "series",
-   "name": "Man Vs Baby"
   },
   {
    "id": "tmdb:69501",

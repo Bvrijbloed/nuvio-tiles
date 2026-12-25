@@ -6,6 +6,11 @@
    "name": "Only Murders in the Building"
   },
   {
+   "id": "tmdb:312359",
+   "type": "series",
+   "name": "Dragon Ball Super: Beerus"
+  },
+  {
    "id": "tmdb:211288",
    "type": "series",
    "name": "Tracker"
@@ -31,24 +36,19 @@
    "name": "Loki"
   },
   {
+   "id": "tmdb:342075",
+   "type": "series",
+   "name": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw"
+  },
+  {
    "id": "tmdb:154521",
    "type": "series",
    "name": "The Kardashians"
   },
   {
-   "id": "tmdb:213375",
-   "type": "series",
-   "name": "VisionQuest"
-  },
-  {
    "id": "tmdb:328337",
    "type": "series",
    "name": "Bluey Compilations"
-  },
-  {
-   "id": "tmdb:75219",
-   "type": "series",
-   "name": "9-1-1"
   }
  ]
 }

@@ -1,6 +1,11 @@
 {
  "metas": [
   {
+   "id": "tmdb:82596",
+   "type": "series",
+   "name": "Emily in Paris"
+  },
+  {
    "id": "tmdb:302837",
    "type": "series",
    "name": "Toos: The Van der Valk Kidnapping"
@@ -39,11 +44,6 @@
    "id": "tmdb:320759",
    "type": "series",
    "name": "Hide and See!"
-  },
-  {
-   "id": "tmdb:289729",
-   "type": "series",
-   "name": "Unaccustomed Earth"
   },
   {
    "id": "tmdb:233592",

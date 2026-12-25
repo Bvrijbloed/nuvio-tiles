@@ -11,9 +11,14 @@
    "name": "How the Grinch Stole Christmas"
   },
   {
-   "id": "tmdb:587357",
+   "id": "tmdb:527435",
    "type": "movie",
-   "name": "Miss Moxy"
+   "name": "The Christmas Chronicles"
+  },
+  {
+   "id": "tmdb:645757",
+   "type": "movie",
+   "name": "That Christmas"
   },
   {
    "id": "tmdb:940009",
@@ -26,29 +31,24 @@
    "name": "Tummy Tom 2: A New Friend for Tummy Tom"
   },
   {
+   "id": "tmdb:615666",
+   "type": "movie",
+   "name": "A Boy Called Christmas"
+  },
+  {
+   "id": "tmdb:587357",
+   "type": "movie",
+   "name": "Miss Moxy"
+  },
+  {
    "id": "tmdb:1301059",
    "type": "movie",
    "name": "Tummy Tom and the Lost Teddybear"
   },
   {
-   "id": "tmdb:675445",
+   "id": "tmdb:654028",
    "type": "movie",
-   "name": "PAW Patrol: The Movie"
-  },
-  {
-   "id": "tmdb:527435",
-   "type": "movie",
-   "name": "The Christmas Chronicles"
-  },
-  {
-   "id": "tmdb:10191",
-   "type": "movie",
-   "name": "How to Train Your Dragon"
-  },
-  {
-   "id": "tmdb:645757",
-   "type": "movie",
-   "name": "That Christmas"
+   "name": "The Christmas Chronicles: Part Two"
   }
  ]
 }

@@ -26,6 +26,21 @@
    "name": "Resident Evil"
   },
   {
+   "id": "tmdb:1165366",
+   "type": "movie",
+   "name": "De Gaulle: Résistance"
+  },
+  {
+   "id": "tmdb:1165369",
+   "type": "movie",
+   "name": "De Gaulle: Liberté"
+  },
+  {
+   "id": "tmdb:1400940",
+   "type": "movie",
+   "name": "Clayface"
+  },
+  {
    "id": "tmdb:1153576",
    "type": "movie",
    "name": "Street Fighter"
@@ -34,21 +49,6 @@
    "id": "tmdb:1119449",
    "type": "movie",
    "name": "Good Luck, Have Fun, Don't Die"
-  },
-  {
-   "id": "tmdb:1165369",
-   "type": "movie",
-   "name": "De Gaulle: Liberté"
-  },
-  {
-   "id": "tmdb:31586",
-   "type": "movie",
-   "name": "North"
-  },
-  {
-   "id": "tmdb:1649403",
-   "type": "movie",
-   "name": "George Michael: The Faith Tour"
   }
  ]
 }
