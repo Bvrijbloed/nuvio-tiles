@@ -11,11 +11,6 @@
    "name": "Waar de F*ck is Stuk"
   },
   {
-   "id": "tmdb:124428",
-   "type": "series",
-   "name": "B&B Vol Liefde"
-  },
-  {
    "id": "tmdb:8308",
    "type": "series",
    "name": "Expeditie Robinson"
@@ -36,19 +31,24 @@
    "name": "De Moeite Waard ?!"
   },
   {
-   "id": "tmdb:115128",
-   "type": "series",
-   "name": "Het Perfecte Plaatje"
-  },
-  {
    "id": "tmdb:346269",
    "type": "series",
    "name": "Kerst met de Meilandjes"
   },
   {
+   "id": "tmdb:115128",
+   "type": "series",
+   "name": "Het Perfecte Plaatje"
+  },
+  {
    "id": "tmdb:124272",
    "type": "series",
    "name": "Zeeman Confronteert: Stalkers"
+  },
+  {
+   "id": "tmdb:1603807",
+   "type": "movie",
+   "name": "All You Need Is Love Kerstspecial"
   }
  ]
 }

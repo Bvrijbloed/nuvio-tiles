@@ -36,11 +36,6 @@
    "name": "Marshals"
   },
   {
-   "id": "tmdb:91820",
-   "type": "series",
-   "name": "Couples Therapy"
-  },
-  {
    "id": "tmdb:247718",
    "type": "series",
    "name": "MobLand"
@@ -49,6 +44,11 @@
    "id": "tmdb:333609",
    "type": "series",
    "name": "Crime Scene Raw"
+  },
+  {
+   "id": "tmdb:91820",
+   "type": "series",
+   "name": "Couples Therapy"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "crawlerDate": "December 25, 2026",
- "crawlerScrapedAt": "2026-12-25T20:54:14.162368+00:00",
+ "crawlerDate": "December 26, 2026",
+ "crawlerScrapedAt": "2026-12-26T19:41:58.454994+00:00",
  "applied": [
   {
    "chart": "amazon-prime.movies",
@@ -16,10 +16,10 @@
   },
   {
    "chart": "videoland.overall",
-   "rank": 6,
+   "rank": 5,
    "title": "The Voice Kids",
    "correction": "tv:50481->tv:119935"
   }
  ],
- "generatedAt": "2026-12-25T21:19:52+00:00"
+ "generatedAt": "2026-12-26T20:08:02+00:00"
 }

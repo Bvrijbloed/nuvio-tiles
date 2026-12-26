@@ -26,6 +26,11 @@
    "name": "Practical Magic 2"
   },
   {
+   "id": "tmdb:673",
+   "type": "movie",
+   "name": "Harry Potter and the Prisoner of Azkaban"
+  },
+  {
    "id": "tmdb:49051",
    "type": "movie",
    "name": "The Hobbit: An Unexpected Journey"
@@ -44,11 +49,6 @@
    "id": "tmdb:120",
    "type": "movie",
    "name": "The Lord of the Rings: The Fellowship of the Ring"
-  },
-  {
-   "id": "tmdb:122917",
-   "type": "movie",
-   "name": "The Hobbit: The Battle of the Five Armies"
   }
  ]
 }

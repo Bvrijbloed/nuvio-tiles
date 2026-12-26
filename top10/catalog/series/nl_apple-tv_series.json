@@ -16,11 +16,6 @@
    "name": "Slow Horses"
   },
   {
-   "id": "tmdb:343253",
-   "type": "series",
-   "name": "Timberlake"
-  },
-  {
    "id": "tmdb:248830",
    "type": "series",
    "name": "Stick"
@@ -29,6 +24,11 @@
    "id": "tmdb:130853",
    "type": "series",
    "name": "Bad Monkey"
+  },
+  {
+   "id": "tmdb:343253",
+   "type": "series",
+   "name": "Timberlake"
   },
   {
    "id": "tmdb:97546",

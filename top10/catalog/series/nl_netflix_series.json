@@ -16,11 +16,6 @@
    "name": "Raising the Cannons"
   },
   {
-   "id": "tmdb:290388",
-   "type": "series",
-   "name": "YOLANTHE"
-  },
-  {
    "id": "tmdb:270596",
    "type": "series",
    "name": "The Murder of JonBenét Ramsey"
@@ -31,14 +26,14 @@
    "name": "Trinity"
   },
   {
+   "id": "tmdb:290388",
+   "type": "series",
+   "name": "YOLANTHE"
+  },
+  {
    "id": "tmdb:244447",
    "type": "series",
    "name": "The Hunting Wives"
-  },
-  {
-   "id": "tmdb:1457",
-   "type": "series",
-   "name": "Pride and Prejudice"
   },
   {
    "id": "tmdb:320759",
@@ -46,9 +41,14 @@
    "name": "Hide and See!"
   },
   {
-   "id": "tmdb:233592",
+   "id": "tmdb:157732",
    "type": "series",
-   "name": "Between Lands"
+   "name": "Lawmen: Bass Reeves"
+  },
+  {
+   "id": "tmdb:1457",
+   "type": "series",
+   "name": "Pride and Prejudice"
   }
  ]
 }
