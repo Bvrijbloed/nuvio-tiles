@@ -11,29 +11,29 @@
    "name": "Tracker"
   },
   {
-   "id": "tmdb:312359",
-   "type": "series",
-   "name": "Dragon Ball Super: Beerus"
-  },
-  {
-   "id": "tmdb:125935",
-   "type": "series",
-   "name": "Abbott Elementary"
-  },
-  {
-   "id": "tmdb:346404",
-   "type": "series",
-   "name": "Marvel Recap"
-  },
-  {
    "id": "tmdb:103540",
    "type": "series",
    "name": "Percy Jackson and the Olympians"
   },
   {
+   "id": "tmdb:273247",
+   "type": "series",
+   "name": "The Lowdown"
+  },
+  {
    "id": "tmdb:328337",
    "type": "series",
    "name": "Bluey Compilations"
+  },
+  {
+   "id": "tmdb:456",
+   "type": "series",
+   "name": "The Simpsons"
+  },
+  {
+   "id": "tmdb:125935",
+   "type": "series",
+   "name": "Abbott Elementary"
   },
   {
    "id": "tmdb:84958",
@@ -46,9 +46,9 @@
    "name": "VisionQuest"
   },
   {
-   "id": "tmdb:154521",
+   "id": "tmdb:346404",
    "type": "series",
-   "name": "The Kardashians"
+   "name": "Marvel Recap"
   }
  ]
 }

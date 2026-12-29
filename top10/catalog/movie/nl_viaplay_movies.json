@@ -24,6 +24,16 @@
    "id": "tmdb:1535223",
    "type": "movie",
    "name": "A Royal Montana Christmas"
+  },
+  {
+   "id": "tmdb:1547925",
+   "type": "movie",
+   "name": "A Suite Holiday Romance"
+  },
+  {
+   "id": "tmdb:1027073",
+   "type": "movie",
+   "name": "In the Land of Saints and Sinners"
   }
  ]
 }
