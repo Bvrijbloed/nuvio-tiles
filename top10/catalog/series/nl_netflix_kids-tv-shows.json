@@ -11,19 +11,19 @@
    "name": "Doozie's Doghouse"
   },
   {
+   "id": "tmdb:69501",
+   "type": "series",
+   "name": "Bing"
+  },
+  {
    "id": "tmdb:336605",
    "type": "series",
    "name": "Gabby's Dollhouse: Makers and Bakers Holiday"
   },
   {
-   "id": "tmdb:279601",
+   "id": "tmdb:12225",
    "type": "series",
-   "name": "Man Vs Baby"
-  },
-  {
-   "id": "tmdb:69501",
-   "type": "series",
-   "name": "Bing"
+   "name": "Peppa Pig"
   },
   {
    "id": "tmdb:209710",
@@ -31,9 +31,14 @@
    "name": "CoComelon Lane"
   },
   {
-   "id": "tmdb:12225",
+   "id": "tmdb:114718",
    "type": "series",
-   "name": "Peppa Pig"
+   "name": "Cocomelon"
+  },
+  {
+   "id": "tmdb:279601",
+   "type": "series",
+   "name": "Man Vs Baby"
   }
  ]
 }

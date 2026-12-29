@@ -31,14 +31,14 @@
    "name": "SAS Rogue Heroes"
   },
   {
+   "id": "tmdb:221917",
+   "type": "series",
+   "name": "Max Verstappen: Anatomy of a Champion"
+  },
+  {
    "id": "tmdb:337247",
    "type": "series",
    "name": "30 Years of PDC World Championship"
-  },
-  {
-   "id": "tmdb:216562",
-   "type": "series",
-   "name": "Special Forces: World's Toughest Test"
   }
  ]
 }

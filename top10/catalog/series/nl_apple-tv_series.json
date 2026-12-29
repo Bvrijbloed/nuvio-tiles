@@ -31,14 +31,14 @@
    "name": "Bad Monkey"
   },
   {
-   "id": "tmdb:248830",
-   "type": "series",
-   "name": "Stick"
-  },
-  {
    "id": "tmdb:125988",
    "type": "series",
    "name": "Silo"
+  },
+  {
+   "id": "tmdb:248830",
+   "type": "series",
+   "name": "Stick"
   },
   {
    "id": "tmdb:270476",
@@ -46,9 +46,9 @@
    "name": "Widow's Bay"
   },
   {
-   "id": "tmdb:312693",
+   "id": "tmdb:95396",
    "type": "series",
-   "name": "Small Prophets"
+   "name": "Severance"
   }
  ]
 }
